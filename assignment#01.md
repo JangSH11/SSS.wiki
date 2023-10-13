@@ -21,7 +21,17 @@
 
 ![사진6](https://github.com/JangSH11/SSS/assets/144186026/3b6da81e-b6ef-40f9-832f-f0e675c1d0d9)
 
-5. qgis에 다운받은 shp 파일을 첨부 해줍니다.
+5. qgis에 다운받은 shp 파일을 첨부 해줍니다. (2번과 같은 방법)
+
+![사진7](https://github.com/JangSH11/SSS/assets/144186026/095b96fa-77a1-4b3a-98b3-c940b61fcc00)
+
+6. 대표적인 공공기관인 구청의 위치를 알아봅니다. 광고가 있는 부분은 강서구청, 해운대구청으로 치환해줍니다..
+
+![사진8](https://github.com/JangSH11/SSS/assets/144186026/aa51cdb4-718d-420c-b27b-783f4ab4436a)
+
+7. qgis에 겹쳐보며 정확도를 파악해봅니다.
+
+
 
 
 
